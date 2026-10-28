@@ -1,11 +1,9 @@
-"""
-EXERCÍCIO 03: Pares entre Cinco Números
-Disciplina: Lógica de Programação com Python
+contador = 0
 
-ENUNCIADO:
-Solicite 5 números inteiros ao usuário.
-Utilize uma estrutura de repetição e um contador para verificar quantos números pares
-foram digitados. Ao final, imprima a quantidade total.
-"""
+for i in range(5):
+    numero = int(input("Digite um número inteiro: "))
 
-# TODO: Desenvolva o algoritmo abaixo:
+    if numero % 2 == 0:
+        contador += 1
+
+print("Quantidade de números pares:", contador)

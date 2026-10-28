@@ -1,11 +1,14 @@
-"""
-EXERCÍCIO 04: Positivos e Média
-Disciplina: Lógica de Programação com Python
+contador = 0
+soma = 0
 
-ENUNCIADO:
-Leia 6 valores numéricos.
-Conte quantos foram estritamente positivos (> 0) e calcule a média aritmética deles.
-Imprima a quantidade de positivos e a média formatada com 1 casa decimal.
-"""
+for i in range(6):
+    numero = float(input("Digite um valor: "))
 
-# TODO: Desenvolva o algoritmo abaixo:
+    if numero > 0:
+        contador += 1
+        soma += numero
+
+media = soma / contador
+
+print("Quantidade de positivos:", contador)
+print(f"Média: {media:.1f}")

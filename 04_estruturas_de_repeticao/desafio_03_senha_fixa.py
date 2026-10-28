@@ -1,22 +1,10 @@
-"""
-DESAFIO 03: O BUG DA SENHA FIXA DO LABORATÓRIO
-Disciplina: Lógica de Programação com Python
+senha_correta = "2002"
 
-RELATÓRIO DA INVESTIGAÇÃO:
-O laço de repetição do login está em loop infinito mesmo quando o usuário acerta a senha.
+while True:
+    tentativa = input("Digite a senha de acesso: ")
 
-SUA MISSÃO:
-1. Identifique por que o laço não encerra.
-2. Aplique o comando adequado de quebra de fluxo (break).
-"""
-
-# CÓDIGO ORIGINAL COM LOOP INFINITO:
-# senha_correta = "2002"
-# while True:
-#     tentativa = input("Digite a senha de acesso: ")
-#     if tentativa == senha_correta:
-#         print("Acesso Permitido")
-#     else:
-#         print("Senha Invalida")
-
-# TODO: Escreva aqui a versão corrigida:
+    if tentativa == senha_correta:
+        print("Acesso Permitido")
+        break
+    else:
+        print("Senha Invalida")

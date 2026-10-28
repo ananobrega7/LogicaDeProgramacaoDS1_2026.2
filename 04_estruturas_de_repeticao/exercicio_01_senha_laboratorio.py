@@ -1,11 +1,10 @@
-"""
-EXERCÍCIO 01: Senha Fixa do Laboratório
-Disciplina: Lógica de Programação com Python
+senha_correta = "2002"
 
-ENUNCIADO:
-Repita a leitura da senha até que o usuário digite a senha correta (2002).
-Para cada tentativa incorreta, imprima "Senha Invalida".
-Ao acertar, imprima "Acesso Permitido" e finalize o programa.
-"""
+while True:
+    senha = input("Digite a senha: ")
 
-# TODO: Desenvolva o algoritmo abaixo:
+    if senha == senha_correta:
+        print("Acesso Permitido")
+        break
+    else:
+        print("Senha Invalida")
